@@ -1,0 +1,28 @@
+# Perforce
+*.p4ignore
+
+# Visual Studio
+.vs/
+.idea/
+*.user
+*.suo
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+
+# Build output
+x64/
+Debug/
+Release/
+DebugInline/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.dll
+*.exp
+
+# Temporary
+Temporary/

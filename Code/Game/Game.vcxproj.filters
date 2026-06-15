@@ -1,0 +1,181 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Framework">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Framework\App">
+      <UniqueIdentifier>{92168d87-20cc-4986-a62c-493d99d675a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay">
+      <UniqueIdentifier>{35c65b05-3893-4fd7-a418-1fa1664e4c45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Game">
+      <UniqueIdentifier>{048fc76c-bff9-4b7c-bc1f-2246d0e8a3b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\ChessObject">
+      <UniqueIdentifier>{7bffe7d6-c591-4f19-8136-dae797c00c9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Pawn">
+      <UniqueIdentifier>{7fd04d3b-ab48-47cb-af34-9c93fcdb49fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Rook">
+      <UniqueIdentifier>{6619eeb1-1de2-4de4-becf-f633dd2416cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\King">
+      <UniqueIdentifier>{0af14905-699f-4d06-935c-1c719cfed58b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Bishop">
+      <UniqueIdentifier>{b220b5b0-2472-4635-bf3a-aab718491350}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Queen">
+      <UniqueIdentifier>{85ae0af0-7029-42dc-8117-b2df54891986}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\Knight">
+      <UniqueIdentifier>{f524cd8a-002e-4e2b-afd9-144d3a07b6ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data">
+      <UniqueIdentifier>{5ede4399-0dd9-45f3-904f-4696f683171f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\ChessBoard">
+      <UniqueIdentifier>{6a708890-2d34-45da-9152-3781cc7d0705}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\ChessPieceDefinition">
+      <UniqueIdentifier>{1f55de8f-c3f3-4cda-85e5-a8be64a54abf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\ChessPlayer">
+      <UniqueIdentifier>{0b09c981-0b46-4151-a9d7-9cb3e96bbe39}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\ChessMatch">
+      <UniqueIdentifier>{8668350e-5316-4c70-b339-6ab41f99ffe0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Gameplay\ChessPiece">
+      <UniqueIdentifier>{c7ea1d4f-5dc9-4dc4-96e9-e23f5799119b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main_Windows.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="App.cpp">
+      <Filter>Framework\App</Filter>
+    </ClCompile>
+    <ClCompile Include="GameCommon.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+    <ClCompile Include="ChessObject.cpp">
+      <Filter>Gameplay\ChessObject</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Gameplay\Game</Filter>
+    </ClCompile>
+    <ClCompile Include="ChessPlayer.cpp">
+      <Filter>Gameplay\ChessPlayer</Filter>
+    </ClCompile>
+    <ClCompile Include="Pawn.cpp">
+      <Filter>Gameplay\Pawn</Filter>
+    </ClCompile>
+    <ClCompile Include="Rook.cpp">
+      <Filter>Gameplay\Rook</Filter>
+    </ClCompile>
+    <ClCompile Include="King.cpp">
+      <Filter>Gameplay\King</Filter>
+    </ClCompile>
+    <ClCompile Include="Bishop.cpp">
+      <Filter>Gameplay\Bishop</Filter>
+    </ClCompile>
+    <ClCompile Include="Queen.cpp">
+      <Filter>Gameplay\Queen</Filter>
+    </ClCompile>
+    <ClCompile Include="Knight.cpp">
+      <Filter>Gameplay\Knight</Filter>
+    </ClCompile>
+    <ClCompile Include="ChessBoard.cpp">
+      <Filter>Gameplay\ChessBoard</Filter>
+    </ClCompile>
+    <ClCompile Include="ChessPieceDefinition.cpp">
+      <Filter>Gameplay\ChessPieceDefinition</Filter>
+    </ClCompile>
+    <ClCompile Include="ChessMatch.cpp">
+      <Filter>Gameplay\ChessMatch</Filter>
+    </ClCompile>
+    <ClCompile Include="ChessPiece.cpp">
+      <Filter>Gameplay\ChessPiece</Filter>
+    </ClCompile>
+    <ClCompile Include="Tile.cpp">
+      <Filter>Framework</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="App.hpp">
+      <Filter>Framework\App</Filter>
+    </ClInclude>
+    <ClInclude Include="GameCommon.hpp">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineBuildPreferences.hpp">
+      <Filter>Framework</Filter>
+    </ClInclude>
+    <ClInclude Include="ChessObject.hpp">
+      <Filter>Gameplay\ChessObject</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.hpp">
+      <Filter>Gameplay\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="ChessPlayer.hpp">
+      <Filter>Gameplay\ChessPlayer</Filter>
+    </ClInclude>
+    <ClInclude Include="Pawn.hpp">
+      <Filter>Gameplay\Pawn</Filter>
+    </ClInclude>
+    <ClInclude Include="Rook.hpp">
+      <Filter>Gameplay\Rook</Filter>
+    </ClInclude>
+    <ClInclude Include="King.hpp">
+      <Filter>Gameplay\King</Filter>
+    </ClInclude>
+    <ClInclude Include="Bishop.hpp">
+      <Filter>Gameplay\Bishop</Filter>
+    </ClInclude>
+    <ClInclude Include="Queen.hpp">
+      <Filter>Gameplay\Queen</Filter>
+    </ClInclude>
+    <ClInclude Include="Knight.hpp">
+      <Filter>Gameplay\Knight</Filter>
+    </ClInclude>
+    <ClInclude Include="ChessBoard.hpp">
+      <Filter>Gameplay\ChessBoard</Filter>
+    </ClInclude>
+    <ClInclude Include="ChessPieceDefinition.hpp">
+      <Filter>Gameplay\ChessPieceDefinition</Filter>
+    </ClInclude>
+    <ClInclude Include="ChessMatch.hpp">
+      <Filter>Gameplay\ChessMatch</Filter>
+    </ClInclude>
+    <ClInclude Include="ChessPiece.hpp">
+      <Filter>Gameplay\ChessPiece</Filter>
+    </ClInclude>
+    <ClInclude Include="Tile.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="..\..\ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="..\..\Run\Data\GameConfig.xml" />
+    <Xml Include="..\..\Run\Data\Definitions\ChessPieceDefinitions.xml">
+      <Filter>Data</Filter>
+    </Xml>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\Run\Data\Shaders\Diffuse.hlsl">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Shaders\Default.hlsl">
+      <Filter>Data</Filter>
+    </None>
+    <None Include="..\..\Run\Data\Shaders\BlinnPhong.hlsl">
+      <Filter>Data</Filter>
+    </None>
+  </ItemGroup>
+</Project>

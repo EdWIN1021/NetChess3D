@@ -1,0 +1,9 @@
+<Definitions>
+	<ChessPieceDefinition name="King"   count="1" symbol="K" ></ChessPieceDefinition>
+	<ChessPieceDefinition name="Queen"  count="1" symbol="Q"></ChessPieceDefinition>
+	<ChessPieceDefinition name="Rook"   count="2" symbol="R"></ChessPieceDefinition>
+	<ChessPieceDefinition name="Bishop" count="2" symbol="B"></ChessPieceDefinition>
+	<ChessPieceDefinition name="Knight" count="2" symbol="N"></ChessPieceDefinition>
+	<ChessPieceDefinition name="Pawn"   count="8" symbol="P"></ChessPieceDefinition>
+</Definitions>
+
